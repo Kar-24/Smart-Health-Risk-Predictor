@@ -1,4 +1,6 @@
 .git_backup_invalid
+.agents/
+.codex/
 
 __pycache__/
 *.py[cod]
